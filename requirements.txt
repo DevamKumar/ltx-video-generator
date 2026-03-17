@@ -1,0 +1,14 @@
+torch
+diffusers
+transformers
+accelerate
+huggingface_hub
+fastapi
+uvicorn
+imageio
+imageio-ffmpeg
+pydantic
+python-multipart
+tiktoken
+sentencepiece
+protobuf
